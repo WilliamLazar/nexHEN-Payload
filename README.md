@@ -8,7 +8,7 @@ This custom source for [PLK’s PS5 Payload Manager](https://github.com/itsPLK/p
 2. Paste the following URL and select **Add**.
 
 ```text
-https://raw.githubusercontent.com/WilliamLazar/nexHEN-Payload-Repository/main/payloads.json
+https://raw.githubusercontent.com/WilliamLazar/nexHEN-Payload/main/payloads.json
 ```
 
 Look for **nexHEN for PS5** in your sources. The catalog contains one entry named **nexHEN**.
