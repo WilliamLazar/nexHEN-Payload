@@ -29,4 +29,9 @@ The SHA-256 calculated from the downloaded file matches GitHub’s release diges
 
 The catalog pins a specific release. It does not automatically follow new releases. For each update, select the PS5 ELF from the [latest stable release](https://github.com/ItsJokerZz/nexHEN/releases/latest) and verify its SHA-256 against GitHub’s asset digest. Update the release fields and this table together. Keep the ID `nexhen-ps5` unchanged so favorites and autoload settings carry over.
 
-The catalog follows [PLK’s custom repository specification](https://github.com/itsPLK/ps5-payload-manager/blob/main/CUSTOM_REPOSITORIES.md). This is an independent source maintained separately from PLK and ItsJokerZz.
+## Credits
+
+- [**itsPLK**](https://github.com/itsPLK) created [PS5 Payload Manager](https://github.com/itsPLK/ps5-payload-manager) and documented its [custom repository format](https://github.com/itsPLK/ps5-payload-manager/blob/main/CUSTOM_REPOSITORIES.md).
+- [**ItsJokerZz**](https://github.com/ItsJokerZz) created [nexHEN](https://github.com/ItsJokerZz/nexHEN) and publishes the [official releases](https://github.com/ItsJokerZz/nexHEN/releases).
+
+This community catalog is maintained independently of both projects.
