@@ -1,6 +1,8 @@
 # nexHEN for PS5
 
-This custom source for [PLK’s PS5 Payload Manager](https://github.com/itsPLK/ps5-payload-manager) lists one payload, **nexHEN for PS5**. The manager downloads the ELF directly from [ItsJokerZz/nexHEN](https://github.com/ItsJokerZz/nexHEN). This repository hosts only the catalog and its documentation.
+<img align="right" src="assets/nexhen.png" alt="nexHEN logo" width="64" height="64">
+
+This custom source for [PLK’s PS5 Payload Manager](https://github.com/itsPLK/ps5-payload-manager) lists one payload, **nexHEN for PS5**. The manager downloads the ELF directly from [ItsJokerZz/nexHEN](https://github.com/ItsJokerZz/nexHEN) and loads the official nexHEN icon from [icons.json](icons.json).
 
 ## Add the source
 
@@ -12,6 +14,8 @@ https://raw.githubusercontent.com/WilliamLazar/nexHEN-Payload/main/payloads.json
 ```
 
 Look for **nexHEN for PS5** in your sources. The catalog contains one entry named **nexHEN**.
+
+If the default icon still appears, select **Settings → Repository Cache → Clear Cache** to reload the catalog and its icon.
 
 ## Pinned release
 
@@ -33,5 +37,7 @@ The catalog pins a specific release. It does not automatically follow new releas
 
 - [**itsPLK**](https://github.com/itsPLK) created [PS5 Payload Manager](https://github.com/itsPLK/ps5-payload-manager) and documented its [custom repository format](https://github.com/itsPLK/ps5-payload-manager/blob/main/CUSTOM_REPOSITORIES.md).
 - [**ItsJokerZz**](https://github.com/ItsJokerZz) created [nexHEN](https://github.com/ItsJokerZz/nexHEN) and publishes the [official releases](https://github.com/ItsJokerZz/nexHEN/releases).
+
+The [original nexHEN icon](https://github.com/ItsJokerZz/nexHEN/blob/v1.10/source/bootstrapper/assets/images/logo_sicon.png) © 2026 ItsJokerZz is included unchanged under the [GNU GPL v3.0 or later](assets/GPL-3.0-or-later.txt). See the [upstream license notice](https://github.com/ItsJokerZz/nexHEN/blob/v1.10/REUSE.toml).
 
 This community catalog is maintained independently of both projects.

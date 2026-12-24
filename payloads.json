@@ -1,8 +1,10 @@
 {
   "name": "nexHEN for PS5",
+  "icons_url": "icons.json",
   "payloads": [
     {
       "id": "nexhen-ps5",
+      "icon_key": "nexhen-ps5",
       "name": "nexHEN",
       "filename": "nexHEN-PS5.elf",
       "url": "https://github.com/ItsJokerZz/nexHEN/releases/download/v1.10/nexHEN-PS5.elf",
