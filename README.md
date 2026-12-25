@@ -23,11 +23,11 @@ If the default icon still appears, select **Settings → Repository Cache → Cl
 
 | Field | Value |
 | --- | --- |
-| Stable version | [v1.10](https://github.com/ItsJokerZz/nexHEN/releases/tag/v1.10) |
-| Published | 2026-12-13 |
-| PS5 file | [`nexHEN-PS5.elf`](https://github.com/ItsJokerZz/nexHEN/releases/download/v1.10/nexHEN-PS5.elf) |
-| Size | 2,108,872 bytes |
-| SHA-256 | `7ca88ac3bb30e45476188df820c33b652bb245baf06f8c910ea5a714c26e131b` |
+| Stable version | [v1.50](https://github.com/ItsJokerZz/nexHEN/releases/tag/v1.50) |
+| Published | 2026-12-25 |
+| PS5 file | [`nexHEN-PS5.elf`](https://github.com/ItsJokerZz/nexHEN/releases/download/v1.50/nexHEN-PS5.elf) |
+| Size | 2,338,304 bytes |
+| SHA-256 | `90696a2dbda2ba57f0bdc970d88da053cec2b0da5e3f30972ebf9c6ad87caf04` |
 
 <!-- release:end -->
 
